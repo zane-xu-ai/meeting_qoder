@@ -1,5 +1,5 @@
 # POC阶段Dockerfile - 简化版
-FROM python:3.10-slim
+FROM python:3.11-slim
 
 # 设置工作目录
 WORKDIR /app

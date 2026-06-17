@@ -28,7 +28,7 @@ Meeting Qoder 能够自动将会议录音转换为文字记录，并生成结构
 
 ### 1. 环境要求
 
-- Python 3.10+
+- Python 3.11+
 - FFmpeg
 - Ollama (本地LLM) 或 OpenAI API Key
 
@@ -40,7 +40,7 @@ git clone <repository-url>
 cd meeting_qoder
 
 # 创建conda环境
-conda create -n meeting_qoder python=3.10
+conda create -n meeting_qoder python=3.11
 conda activate meeting_qoder
 
 # 安装依赖
