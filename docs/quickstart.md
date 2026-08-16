@@ -8,7 +8,7 @@
 
 ```bash
 # 创建conda环境
-conda create -n meeting_qoder python=3.10
+conda create -n meeting_qoder python=3.11
 conda activate meeting_qoder
 
 # 进入项目目录
